@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Blood - Class 7</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(120deg, #ff4b5c, #ff9a9e);
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 30px;
+  animation: slide 2s ease;
+}
+
+@keyframes slide {
+  from {transform: translateY(-100px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+.card {
+  background: rgba(255,255,255,0.2);
+  margin: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  animation: pop 1.5s;
+}
+
+@keyframes pop {
+  from {transform: scale(0.5); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+.card:hover {
+  background: rgba(0,0,0,0.3);
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+footer {
+  padding: 15px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🩸 ALL ABOUT BLOOD</h1>
+  <p>Fun • Animated • Student Made</p>
+</header>
+
+<div class="card">
+  <h2>What is Blood?</h2>
+  <p>Blood is a fluid connective tissue that keeps us alive ❤️</p>
+</div>
+
+<div class="card">
+  <h2>Blood Components</h2>
+  <p>🔴 RBC – Carry Oxygen<br>
+     ⚪ WBC – Fight Germs<br>
+     🟡 Platelets – Stop Bleeding<br>
+     💧 Plasma – Liquid Part</p>
+</div>
+
+<div class="card">
+  <h2>Functions</h2>
+  <p>Oxygen supply 🚀<br>
+     Protection 🛡️<br>
+     Temperature control 🌡️</p>
+</div>
+
+<footer>
+  Made by Ayush | Class 7 😎
+</footer>
+
+</body>
+</html>
